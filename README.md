@@ -1,0 +1,1 @@
+# SmartPDFAI-NextJS
